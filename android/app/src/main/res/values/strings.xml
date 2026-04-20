@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">I-Finance</string>
+    <string name="title_activity_main">I-Finance</string>
+    <string name="package_name">com.ifinance.app</string>
+    <string name="custom_url_scheme">com.ifinance.app</string>
+</resources>
